@@ -70,6 +70,8 @@ Whenever there is a new patch to the game the units XML files probably got edite
 ## Completion status
 Currently all Factions expect Tyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well.
 
+A detailed description of what soundfiles where used for what unit might get added later depending on how big the interest in this is.
+
 ## FAQ
 * Why do I need the Dawn of War games for this? - I didn't feel like getting my stuff taken down because of copyright
 * Why no Tyranid voiceacting? - There is a config for tyranid voiceacting as well. however it uses sounds from starcraft broodwar and starcraft 2 as there are no Tyranids in the original Dawn of War. Since I already put up a barrier by requiring the original Dawn of War and expansions I didnt feel like putting up another roadblock. Also the extraction of the SC2 soundfiles proved to be far more painful and dirty. I thought about using the Tyranids from Dawn of War 2 but that would be putting up another roadblock instead. I also run into some problems with the Dawn of War 2 soundfiles as well as their quality being noticable worse
