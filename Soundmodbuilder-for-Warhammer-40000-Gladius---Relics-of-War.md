@@ -18,9 +18,9 @@ Hello, this is a collection of small python skripts that together with some othe
 
 ## Requirements to use this
 * For the **Soundfiles **we need the Dawn of War **basegame, dark crusade & soulstorm** expansion (or someone who can give you the SGAs ;) ). **you might be able to get away with just having the basegame and soulstorm** as soulstorm seems to contain at least most of the voicefiles from dark crusade but I can't guarantee this
-* To **extract the soundfiles** we need "Corsix's Mod Studio": http://modstudio.corsix.org/
-* To **convert the soundfiles to .wav** we need "DoW_Sound_Export" http://www.mediafire.com/?4zzdmjefyq4
-* To run the **.py scripts** we need "Python3": https://www.python.org/
+* To **extract the soundfiles** we need "Corsix's Mod Studio": [http://modstudio.corsix.org/](http://modstudio.corsix.org/)
+* To **convert the soundfiles to .wav** we need "DoW_Sound_Export" [https://www.moddb.com/tutorials/extracting-the-music-from-dawn-of-war-mods](https://www.moddb.com/tutorials/extracting-the-music-from-dawn-of-war-mods)
+* To run the **.py scripts** we need "Python3": [https://www.python.org/](https://www.python.org/)
 
 ## Why did I make this?
 I like the Dawn of War voiceacting a lot and while I greatly enjoy Warhammer 40000 Gladius - Relics of War, without voiceacting there was something missing. I created this soundmod for my own but figured there should be more people out there who would love to see the Dawn of War voiceacting in this. Since I don't own the copyright to the Dawn of War soundfiles, I figured this would be a way to let others profit from this. It also gives you the ability to easily create your own soundmod, adapt the soundmod to new patches and to have a non-english voiceacting easily available. Notice that there is already a custom voiceacting mod out there [too many voices by TOFFster](https://steamcommunity.com/app/489630/discussions/7/1777136225045970051/)
