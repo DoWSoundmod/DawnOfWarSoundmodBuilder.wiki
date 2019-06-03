@@ -67,8 +67,10 @@ You find each .sga archive with the soundfiles in the directory of the correspon
 ### Gamepatches
 Whenever there is a new patch to the game the units XML files probably got edited. Therefore you need to rebuild the soundmod **every time a new patch comes out**. For this simply repeat step 9-14
 
+## Completion status
+Currently all Factions expect Tyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well.
 
-### FAQ
+## FAQ
 * Why do I need the Dawn of War games for this? - I didn't feel like getting my stuff taken down because of copyright
 * Why no Tyranid voiceacting? - There is a config for tyranid voiceacting as well. however it uses sounds from starcraft broodwar and starcraft 2 as there are no Tyranids in the original Dawn of War. Since I already put up a barrier by requiring the original Dawn of War and expansions I didnt feel like putting up another roadblock. Also the extraction of the SC2 soundfiles proved to be far more painful and dirty. I thought about using the Tyranids from Dawn of War 2 but that would be putting up another roadblock instead. I also run into some problems with the Dawn of War 2 soundfiles as well as their quality being noticable worse
 * Will this work with language X? - This should work with every language that Dawn of War has voicelines in. However since the amount of voicelines might differ from each localized version, you might have to make adjustments to the config. This first version was created with the german soundfiles as a template, I will hopefully get the time to test a english config soon© but feel free to send me / upload a working one if you cant wait.
