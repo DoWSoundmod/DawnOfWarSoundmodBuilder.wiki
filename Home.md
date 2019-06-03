@@ -1,1 +1,78 @@
-Welcome to the DawnOfWarSoundmodBuilder wiki!
+# Introduction
+Hello, this is a collection of small python skripts that together with some other requirements enable you to add voiceacting to your units in Warhammer 40000 Gladius - Relics of War. The following is a short summary of how to use this tool and the general requirements. Further down will be a more detailed description of the scripts at hand later down the line.
+
+## Contents of this Repository
+### Usage required
+* InputWav - folder to place the soundfiles you need
+* InputXML - folder to place the units XML-files in
+* output - folder where the build mod will be in after you completed all steps
+* copyFDAfiles.py - script to copy some files and rename them for later use
+* silent.wav - backup of a .wav file that also exists in the "InputWav"-folder
+* Soundconfig.xml - xml that is used to configurate the soundmod
+* Soundmodbuilder.py - script to actually build the soundmod
+
+### Usage Optional
+* Config-Templater.py - script to create your own Soundconfig.xml-template in case you want to use this for your very own soundmod
+* Soundconfig_template.xml - an example of said Soundconfig.xml-template
+* SoundconfigWithTyranids.xml - optional Soundconfig that also features voices for the Tyranids
+
+## Requirements to use this
+* For the **Soundfiles **we need the Dawn of War **basegame, dark crusade & soulstorm** expansion (or someone who can give you the SGAs ;) ). **you might be able to get away with just having the basegame and soulstorm** as soulstorm seems to contain at least most of the voicefiles from dark crusade but I can't guarantee this
+* To **extract the soundfiles** we need "Corsix's Mod Studio": http://modstudio.corsix.org/
+* To **convert the soundfiles to .wav** we need "DoW_Sound_Export" http://www.mediafire.com/?4zzdmjefyq4
+* To run the **.py scripts** we need "Python3": https://www.python.org/
+
+## Why did I make this?
+I like the Dawn of War voiceacting a lot and while I greatly enjoy Warhammer 40000 Gladius - Relics of War, without voiceacting there was something missing. I created this soundmod for my own but figured there should be more people out there who would love to see the Dawn of War voiceacting in this. Since I don't own the copyright to the Dawn of War soundfiles, I figured this would be a way to let others profit from this. It also gives you the ability to easily create your own soundmod, adapt the soundmod to new patches and to have a non-english voiceacting easily available. Notice that there is already a custom voiceacting mod out there [too many voices by TOFFster](https://steamcommunity.com/app/489630/discussions/7/1777136225045970051/)
+
+## Whats the general state of this tool?
+More on that further down in the FAQ / additional information will be added later as well.
+
+## How to use this
+You find each .sga archive with the soundfiles in the directory of the corresponding Dawn of War expansion/base game
+* The Dawn of War base game soundfiles are in the "W40kData-Sound-Speech.sga"
+* The Dark Crusade soundfiles are in the "DXP2Data-Sound-Speech.sga"
+* The Soulstorm soundfiles are in "W40kData-Sound-Speech.sga". While its the same name as the base game it contains different files!
+
+### Preparation
+1. Download this repository and unpack it somewhere on your computer
+2. locate the the files that contain the voicelines from the Dawn of War games. I suggest moving them into a separate folder for easier use.
+
+### Corsix's Mod Studio
+3. Use "Corsix's Mod Studio" to unpack each .sga into its own folder:
+
+![Corsix step 1](https://i.imgur.com/MrT0dLh.png)
+![Corsix step 2](https://i.imgur.com/4XmDzGO.png)
+
+### Convert to fda to .wav
+4. To collect the files from each archive, move "copyFDAfiles.py" into the folder, this should looks something like this:
+![](https://i.imgur.com/ltQhdar.png)
+5. run "copyFDAfiles.py" you now got a folder named "output.folder" which contains all the .fda-files we unpacked. This are the soundfiles we need, we however have to convert them to .wav first.
+
+6. move all the files from "output.folder" into the folder of the "DoW_Sound_Export":
+![](https://i.imgur.com/UokNE10.png)
+
+7. Run the "fda to aifc to wav.cmd". I recommend using rightclick->order files by->type so you have an easier time to collect all the .wav files
+
+### Building the Soundmod
+8. Move all .wav-files to the "InputWav"-Folder of the actual DoW Soundmodbuilder
+9. Go to steamapps\common\Warhammer 40000 Gladius - Relics of War\Data\World\Units, select all folders and copy them into "InputXML"-folder of the DoW Soundmodbuilder. It should look like this:
+![](https://i.imgur.com/j6CUen7.png)
+10. In the DoW Soundmodbuilder-directory, copy the "silent.wav" into the I"nputWav"-folder if it isnt already there
+11. Run "Soundmodbuilder.py"
+12. Create a folder in "Documents\Proxy Studios\Gladius\Mods" with whatever name you want
+13. Move contents of the "output"-folder of the DoW Soundmodbuilder into the created folder("Documents\Proxy Studios\Gladius\Mods\[NameOfYourChoice]\Data"
+14. Enjoy your game
+
+### Gamepatches
+Whenever there is a new patch to the game the units XML files probably got edited. Therefore you need to rebuild the soundmod **every time a new patch comes out**. For this simply repeat step 9-14
+
+## Completion status
+Currently all Factions expect Tyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well.
+
+A detailed description of what soundfiles where used for what unit might get added later depending on how big the interest in this is.
+
+## FAQ
+* Why do I need the Dawn of War games for this? - I didn't feel like getting my stuff taken down because of copyright
+* Why no Tyranid voiceacting? - There is a config for tyranid voiceacting as well. however it uses sounds from starcraft broodwar and starcraft 2 as there are no Tyranids in the original Dawn of War. Since I already put up a barrier by requiring the original Dawn of War and expansions I didnt feel like putting up another roadblock. Also the extraction of the SC2 soundfiles proved to be far more painful and dirty. I thought about using the Tyranids from Dawn of War 2 but that would be putting up another roadblock instead. I also run into some problems with the Dawn of War 2 soundfiles as well as their quality being noticable worse
+* Will this work with language X? - This should work with every language that Dawn of War has voicelines in. However since the amount of voicelines might differ from each localized version, you might have to make adjustments to the config. This first version was created with the german soundfiles as a template, I will hopefully get the time to test a english config soon© but feel free to send me / upload a working one if you cant wait.
