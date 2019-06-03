@@ -70,6 +70,8 @@ Whenever there is a new patch to the game the units XML files probably got edite
 ## Completion status
 Currently all Factions expect Tyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well.
 
+Necron voiceacting isnt tested yet and definitely needs some volume adjustment which will happen soon-ish
+
 A detailed description of what soundfiles where used for what unit might get added later depending on how big the interest in this is.
 
 ## FAQ
