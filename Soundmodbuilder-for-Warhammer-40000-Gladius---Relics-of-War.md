@@ -55,14 +55,15 @@ You find each .sga archive with the soundfiles in the directory of the correspon
 7. Run the "fda to aifc to wav.cmd". I recommend using rightclick->order files by->type so you have an easier time to collect all the .wav files
 
 ### Building the Soundmod
-8. Move all .wav-files to the "InputWav"-Folder of the actual DoW Soundmodbuilder
-9. Go to steamapps\common\Warhammer 40000 Gladius - Relics of War\Data\World\Units, select all folders and copy them into "InputXML"-folder of the DoW Soundmodbuilder. It should look like this:
+8. Run "Soundmodbuilder.py" so all the required directories are created.
+9. Move all .wav-files to the "InputWav"-Folder of the actual DoW Soundmodbuilder
+10. Go to steamapps\common\Warhammer 40000 Gladius - Relics of War\Data\World\Units, select all folders and copy them into "InputXML"-folder of the DoW Soundmodbuilder. It should look like this:
 ![](https://i.imgur.com/j6CUen7.png)
-10. In the DoW Soundmodbuilder-directory, copy the "silent.wav" into the I"nputWav"-folder if it isnt already there
-11. Run "Soundmodbuilder.py"
-12. Create a folder in "Documents\Proxy Studios\Gladius\Mods" with whatever name you want
-13. Move contents of the "output"-folder of the DoW Soundmodbuilder into the created folder("Documents\Proxy Studios\Gladius\Mods\[NameOfYourChoice]\Data"
-14. Enjoy your game
+11. In the DoW Soundmodbuilder-directory, copy the "silent.wav" into the I"nputWav"-folder if it isnt already there
+12. Run "Soundmodbuilder.py"
+13. Create a folder in "Documents\Proxy Studios\Gladius\Mods" with whatever name you want
+14. Move contents of the "output"-folder of the DoW Soundmodbuilder into the created folder("Documents\Proxy Studios\Gladius\Mods\[NameOfYourChoice]\Data"
+15. Enjoy your game
 
 ### Gamepatches
 Whenever there is a new patch to the game the units XML files probably got edited. Therefore you need to rebuild the soundmod **every time a new patch comes out**. For this simply repeat step 9-14
