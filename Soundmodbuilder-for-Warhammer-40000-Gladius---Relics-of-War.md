@@ -66,7 +66,7 @@ You find each .sga archive with the soundfiles in the directory of the correspon
 15. Enjoy your game
 
 ### Gamepatches
-Whenever there is a new patch to the game the units XML files probably got edited. Therefore you need to rebuild the soundmod **every time a new patch comes out**. For this simply repeat step 9-14
+Whenever there is a new patch to the game the units XML files probably got edited. Therefore you need to rebuild the soundmod **every time a new patch comes out**. For this simply repeat steps 10-14
 
 ## Completion status
 Currently all Factions expect Tyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well.
