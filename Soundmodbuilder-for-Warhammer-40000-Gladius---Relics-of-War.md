@@ -55,7 +55,7 @@ You find each .sga archive with the soundfiles in the directory of the correspon
 7. Run the "fda to aifc to wav.cmd". I recommend using rightclick->order files by->type so you have an easier time to collect all the .wav files
 
 ### Building the Soundmod
-8. Run "Soundmodbuilder.py" so all the required directories are created.
+8. Run "Soundmodbuilder.py" so all the required directories are created. You will get an error but you don't have to worry about it, simply move on to the next step.
 9. Move all .wav-files to the "InputWav"-Folder of the actual DoW Soundmodbuilder
 10. Go to steamapps\common\Warhammer 40000 Gladius - Relics of War\Data\World\Units, select all folders and copy them into "InputXML"-folder of the DoW Soundmodbuilder. It should look like this:
 ![](https://i.imgur.com/j6CUen7.png)
