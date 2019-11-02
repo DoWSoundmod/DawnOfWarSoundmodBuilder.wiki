@@ -69,9 +69,7 @@ You find each .sga archive with the soundfiles in the directory of the correspon
 Whenever there is a new patch to the game the units XML files probably got edited. Therefore you need to rebuild the soundmod **every time a new patch comes out**. For this simply repeat steps 10-14
 
 ## Completion status
-Currently all Factions exceptTyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well.
-
-Necron voiceacting isnt tested yet and definitely needs some volume adjustment which will happen soon-ish
+Currently all Factions exceptTyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well, but you need to collect the required Starcraft and Starcraft 2 audiofiles on your own until I found a easy way to extract them and make a guide for it / find a guide for it. The sounds from the original Starcraft are easy to aquire, the program that is used to get the Starcraft 2 sounds does crash randomly on extraction.
 
 A detailed description of what soundfiles where used for what unit might get added later depending on how big the interest in this is.
 
