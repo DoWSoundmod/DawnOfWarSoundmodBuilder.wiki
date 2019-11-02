@@ -36,7 +36,7 @@ You find each .sga archive with the soundfiles in the directory of the correspon
 
 ### Preparation
 1. Download this repository and unpack it somewhere on your computer
-2. locate the the files that contain the voicelines from the Dawn of War games. I suggest moving them into a separate folder for easier use.
+2. locate the the files that contain the voicelines from the Dawn of War games. I suggest to copy them into a separate folder for easier use.
 
 ### Corsix's Mod Studio
 3. Use "Corsix's Mod Studio" to unpack each .sga into its own folder:
