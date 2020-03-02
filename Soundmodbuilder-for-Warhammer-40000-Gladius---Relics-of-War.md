@@ -60,10 +60,11 @@ You find each .sga archive with the soundfiles in the directory of the correspon
 10. Go to steamapps\common\Warhammer 40000 Gladius - Relics of War\Data\World\Units, select all folders and copy them into "InputXML"-folder of the DoW Soundmodbuilder. It should look like this:
 ![](https://i.imgur.com/j6CUen7.png)
 11. In the DoW Soundmodbuilder-directory, copy the "silent.wav" into the "InputWav"-folder if it isnt already there
-12. Run "Soundmodbuilder.py"
-13. Create a folder in "Documents\Proxy Studios\Gladius\Mods" with whatever name you want
-14. Move contents of the "output"-folder of the DoW Soundmodbuilder into the created folder("Documents\Proxy Studios\Gladius\Mods\[NameOfYourChoice]\Data"
-15. Enjoy your game
+12. Depending on the language of your Dawn of War install you might have to make some adjustments. The Soundconfig provided is for english, additional configurations can be found in 'SoundConfigs/[language]'. Replace the Soundconfig.xml in the base directory. If there is no Soundconfig.xml for the language of your Dawn of War install you will have to make some adjustments yourself.
+13. Run "Soundmodbuilder.py"
+14. Create a folder in "Documents\Proxy Studios\Gladius\Mods" with whatever name you want
+15. Move contents of the "output"-folder of the DoW Soundmodbuilder into the created folder("Documents\Proxy Studios\Gladius\Mods\[NameOfYourChoice]\Data"
+16. Enjoy your game
 
 ### Gamepatches
 Whenever there is a new patch to the game the units XML files probably got edited. Therefore you need to rebuild the soundmod **every time a new patch comes out**. For this simply repeat steps 10-14
