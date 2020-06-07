@@ -9,7 +9,7 @@ Hello, this is a collection of small python skripts that together with some othe
 * copyFDAfiles.py - script to copy some files and rename them for later use
 * silent.wav - backup of a .wav file that also exists in the "InputWav"-folder
 * Soundconfig.xml - xml that is used to configurate the soundmod
-* Soundmodbuilder.py - script to actually build the soundmod
+* Soundmodbuilder_v1.2.py - script to actually build the soundmod
 
 ### Usage Optional
 * Config-Templater.py - script to create your own Soundconfig.xml-template in case you want to use this for your very own soundmod
@@ -55,22 +55,22 @@ You find each .sga archive with the soundfiles in the directory of the correspon
 7. Run the "fda to aifc to wav.cmd". I recommend using rightclick->order files by->type so you have an easier time to collect all the .wav files
 
 ### Building the Soundmod
-8. Run "Soundmodbuilder.py" so all the required directories are created. You will get an error but you don't have to worry about it, simply move on to the next step.
+8. Run "Soundmodbuilder_v1.2.py" so all the required directories are created. You will get an error but you don't have to worry about it, simply move on to the next step.
 9. Move all .wav-files to the "InputWav"-Folder of the actual DoW Soundmodbuilder
 10. Go to steamapps\common\Warhammer 40000 Gladius - Relics of War\Data\World\Units, select all folders and copy them into "InputXML"-folder of the DoW Soundmodbuilder. It should look like this:
 ![](https://i.imgur.com/j6CUen7.png)
 11. In the DoW Soundmodbuilder-directory, copy the "silent.wav" into the "InputWav"-folder if it isnt already there
 12. Depending on the language of your Dawn of War install you might have to make some adjustments to the Soundconfig.xml in the base directory of the mod. The Soundconfig provided is for english, additional configurations can be found in 'SoundConfigs/[language]'. Replace the Soundconfig.xml in the base directory. If there is no Soundconfig.xml for the language of your Dawn of War install you will have to make some adjustments yourself.
-13. Run "Soundmodbuilder.py"
+13. Run "Soundmodbuilder_v1.2.py"
 14. Create a folder in "Documents\Proxy Studios\Gladius\Mods" with whatever name you want
 15. Move contents of the "output"-folder of the DoW Soundmodbuilder into the created folder("Documents\Proxy Studios\Gladius\Mods\[NameOfYourChoice]\Data"
 16. Enjoy your game
 
 ### Gamepatches
-Whenever there is a new patch to the game the units XML files probably got edited. Therefore you need to rebuild the soundmod **every time a new patch comes out**. For this simply repeat steps 10-14
+As of Version 1.2 of the Soundmodbuilder, you no longer need to rebuild the mod after each update. If you used this mod before the release of 1.2, simply download "Soundmodbuilder_v1.2.py", replace "Soundmodbuilder.py" with it. Delete everything in the 'output' folder. Download the updated 'Soundconfig.xml' and replace the old to add voicelines to the new Assault Pack units. Then simply run "Soundmodbuilder_v1.2.py" and install the mod as usual. It is important that you delete the old mod from '\Documents\Proxy Studios\Gladius\Mods\' as well.
 
 ## Completion status
-Currently all Factions exceptTyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well, but you need to collect the required Starcraft and Starcraft 2 audiofiles on your own until I found a easy way to extract them and make a guide for it / find a guide for it. The sounds from the original Starcraft are easy to aquire, the program that is used to get the Starcraft 2 sounds does crash randomly on extraction.
+Currently all Factions except Tyranids got voicelines assigned via the "Soundconfig.xml". The only unit missing voicelines is the Weirdboy from the Orks. With the "SoundconfigWithTyranids.xml" Tyranids get voices as well, but you need to collect the required Starcraft and Starcraft 2 audiofiles on your own until I found a easy way to extract them and make a guide for it / find a guide for it. The sounds from the original Starcraft are easy to aquire, the program that is used to get the Starcraft 2 sounds does crash randomly on extraction.
 
 A detailed description of what soundfiles where used for what unit might get added later depending on how big the interest in this is.
 
