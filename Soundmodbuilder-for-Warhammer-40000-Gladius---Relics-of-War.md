@@ -17,7 +17,7 @@ Hello, this is a collection of small python skripts that together with some othe
 * SoundconfigWithTyranids.xml - optional Soundconfig that also features voices for the Tyranids
 
 ## Requirements to use this
-* For the **Soundfiles** we need the Dawn of War **basegame, dark crusade & soulstorm** expansion (or someone who can give you the SGAs ;) ). **you might be able to get away with just having the basegame and soulstorm** as soulstorm seems to contain at least most of the voicefiles from dark crusade but I can't guarantee this
+* For the **Soundfiles** we need the Dawn of War **basegame, dark crusade & soulstorm** expansion (or someone who can give you the SGAs ;) ).
 * To **extract the soundfiles** we need "Corsix's Mod Studio": [http://modstudio.corsix.org/](http://modstudio.corsix.org/)
 * To **convert the soundfiles to .wav** we need "DoW_Sound_Export" [https://www.moddb.com/tutorials/extracting-the-music-from-dawn-of-war-mods](https://www.moddb.com/tutorials/extracting-the-music-from-dawn-of-war-mods)
 * To run the **.py scripts** we need "Python3": [https://www.python.org/](https://www.python.org/)
