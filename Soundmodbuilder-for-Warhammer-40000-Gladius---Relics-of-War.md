@@ -1,6 +1,9 @@
 # Introduction
 Hello, this is a collection of small python skripts that together with some other requirements enable you to add voiceacting to your units in Warhammer 40000 Gladius - Relics of War. The following is a short summary of how to use this tool and the general requirements. Further down will be a more detailed description of the scripts at hand later down the line.
 
+### Soundfiles
+As long as its up, soundfiles can be found HERE: https://github.com/DowSoundFiles/SoundFiles
+
 ## Contents of this Repository
 ### Usage required
 * InputWav - folder to place the soundfiles you need
@@ -17,7 +20,7 @@ Hello, this is a collection of small python skripts that together with some othe
 * SoundconfigWithTyranids.xml - optional Soundconfig that also features voices for the Tyranids
 
 ## Requirements to use this
-* For the **Soundfiles** we need the Dawn of War **basegame, dark crusade & soulstorm** expansion (or someone who can give you the SGAs ;) ).
+* As long as it works, the soundfiles can be found here: https://github.com/DowSoundFiles/SoundFiles Otherwise: For the **Soundfiles** we need the Dawn of War **basegame, dark crusade & soulstorm** expansion (or someone who can give you the SGAs ;) ).
 * To **extract the soundfiles** we need "Corsix's Mod Studio": [http://modstudio.corsix.org/](http://modstudio.corsix.org/)
 * To **convert the soundfiles to .wav** we need "DoW_Sound_Export". The old link is dead but it can be found in these posts: [modDB discussion](https://www.moddb.com/mods/ultimate-apocalypse-mod/forum/thread/music-of-battle) or [reddit link](https://www.reddit.com/r/dawnofwar/comments/ibcial/how_do_i_extract_sound_effects_from_dawn_of_war_1/)
 * To run the **.py scripts** we need "Python3": [https://www.python.org/](https://www.python.org/)
